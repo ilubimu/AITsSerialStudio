@@ -1,0 +1,7 @@
+# AITs Serial Studio
+# Author: Hengchen Tian (ilubimu)
+
+# Runtime + build toolchain, pinned for reproducible single-file builds
+PySide6==6.7.2
+pyinstaller==6.9.0
+Pillow==9.4.0
